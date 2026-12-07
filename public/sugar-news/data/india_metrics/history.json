@@ -597,6 +597,23 @@
       "status": "ok"
     },
     {
+      "indicator": "india_retail_price",
+      "data_date": "2026-12-06",
+      "price_inr_per_kg": 60.57,
+      "previous_data_date": "2026-11-29",
+      "previous_value": 60.85,
+      "change_value": -0.28,
+      "change_percent": -0.46,
+      "previous_year_date": null,
+      "previous_year_value": null,
+      "year_on_year_change": null,
+      "year_on_year_change_percent": null,
+      "source_name": "Department of Consumer Affairs Price Monitoring",
+      "source_url": "https://fcainfoweb.nic.in/",
+      "fetched_at": "2026-12-07T11:16:32+08:00",
+      "status": "ok"
+    },
+    {
       "indicator": "india_wholesale_price",
       "data_date": "2026-07-26",
       "price_inr_per_quintal": 4534.53,
@@ -1227,6 +1244,24 @@
       "status": "ok"
     },
     {
+      "indicator": "india_wholesale_price",
+      "data_date": "2026-12-06",
+      "price_inr_per_quintal": 5640.65,
+      "price_inr_per_kg": 56.4065,
+      "previous_data_date": "2026-11-29",
+      "previous_value": 5661.44,
+      "change_value": -20.79,
+      "change_percent": -0.37,
+      "previous_year_date": null,
+      "previous_year_value": null,
+      "year_on_year_change": null,
+      "year_on_year_change_percent": null,
+      "source_name": "Department of Consumer Affairs Price Monitoring",
+      "source_url": "https://fcainfoweb.nic.in/",
+      "fetched_at": "2026-12-07T11:16:32+08:00",
+      "status": "ok"
+    },
+    {
       "indicator": "up_ex_mill_price",
       "data_date": "2026-07-27",
       "grade": "M/30",
@@ -1351,5 +1386,5 @@
       "status": "ok"
     }
   ],
-  "lastUpdatedAt": "2026-11-30T11:40:53+08:00"
+  "lastUpdatedAt": "2026-12-07T11:17:06+08:00"
 }
