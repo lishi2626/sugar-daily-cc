@@ -1,11 +1,11 @@
 {
   "latestNewsDate": null,
-  "lastRunAt": "2026-12-13T17:42:03+08:00",
+  "lastRunAt": "2026-12-13T17:50:04+08:00",
   "lastRunStatus": "failed",
   "timezone": "Asia/Shanghai",
   "details": {
     "target_date": "2026-12-12",
     "task_root": "/tmp/Sugar News"
   },
-  "error": "Verified item 5 contains raw LMT/lmt unit"
+  "error": "Verified item 6 contains raw LMT/lmt unit"
 }
