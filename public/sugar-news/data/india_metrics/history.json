@@ -661,7 +661,7 @@
       "year_on_year_change_percent": null,
       "source_name": "Department of Consumer Affairs Price Monitoring",
       "source_url": "https://fcainfoweb.nic.in/",
-      "fetched_at": "2026-12-28T10:09:45+08:00",
+      "fetched_at": "2026-12-28T10:18:52+08:00",
       "status": "ok"
     },
     {
@@ -1363,7 +1363,7 @@
       "year_on_year_change_percent": null,
       "source_name": "Department of Consumer Affairs Price Monitoring",
       "source_url": "https://fcainfoweb.nic.in/",
-      "fetched_at": "2026-12-28T10:09:45+08:00",
+      "fetched_at": "2026-12-28T10:18:52+08:00",
       "status": "ok"
     },
     {
@@ -1491,5 +1491,5 @@
       "status": "ok"
     }
   ],
-  "lastUpdatedAt": "2026-12-28T10:10:02+08:00"
+  "lastUpdatedAt": "2026-12-28T10:19:08+08:00"
 }
